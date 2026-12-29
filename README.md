@@ -15,7 +15,7 @@ Contact: [vikalpparashar1412@gmail.com] · [https://www.linkedin.com/in/vikalp-p
 | 3 | Privilege Audit | RBAC and least privilege | [READ HERE](https://github.com/Vikalpparashar/security-portfolio/blob/main/Privilege%20Audit/README.md) |
 | 4 | The Friday Deploy | Compute attack surface | [READ HERE](https://github.com/Vikalpparashar/security-portfolio/tree/main/THE%20FRIDAY%20DEPLOY)|
 | 5 | Network Like An Operative | Network segmentation | [READ HERE](https://github.com/Vikalpparashar/security-portfolio/tree/main/Network%20Like%20An%20Operative) |
-| 6 | Bucket Looting | Storage exposure hunting | coming, week 6 |
+| 6 | Bucket Looting | Storage exposure hunting | [READ HERE](https://github.com/Vikalpparashar/security-portfolio/tree/main/Looting%20Buckets) |
 | 7 | Find the Anomaly | Log analysis and KQL | coming, week 7 |
 | 8 | Hunt the Threat | SIEM operations (Sentinel) | coming, week 8 |
 | 9 | Score the Tenant | Cloud security posture | coming, week 9 |
